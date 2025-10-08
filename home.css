@@ -63,7 +63,7 @@ input {
 
 .subhead-container {
     height: 40px;
-    width: auto;
+    width: 100%;
     align-items: center;
     justify-content: start;
     background-color: white;
@@ -92,7 +92,7 @@ h2 {
 }
 
 .firstsection-container {
-        padding-left: 7px;
+        padding-left: 10px;
 }
 
 .first-text, .secondtext {
@@ -212,3 +212,4 @@ select {
     
 
 } 
+
