@@ -1,0 +1,213 @@
+body {
+    font-family: sans-serif;
+    padding-top: 46px;
+    padding-left: 250px; 
+}
+
+.title-bar {
+    background-color: #e0e0e0;
+    height: 46px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;  
+    z-index: 1000; 
+}
+
+.contact-icon {
+    position: absolute;
+    right: 40px;
+    top: 8px;
+}
+
+.title-logo {
+    position: absolute;
+    left: 20px;
+    height: 75px;
+}
+
+input {
+    padding: 20px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    margin-left: 0;
+    border: none;
+}
+
+.menu-bar {
+    background-color: rgb(130, 143, 130);
+    color: #333;
+    position: absolute;
+    top: 46px;
+    bottom: 0;
+    left: 0;
+    height: 100vh;
+    width: 210px;
+    padding: 60px 20px 60px 0px;
+}
+
+.menu-bar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0 20px;
+}
+
+.menu-bar li {
+    margin-bottom: 10px;
+}
+
+.menu-bar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.subhead-container {
+    height: 40px;
+    width: 100%;
+    align-items: center;
+    justify-content: start;
+    background-color: white;
+    line-height: 19px;
+}
+
+.mainsection-container {
+    background-color: rgba(237, 229, 229, 0.367);    
+}
+   
+.home-sub-headerlink {
+    color: transparent;
+}
+
+.home, .Jamb-e-facility {
+    border: none;
+    margin: 10px;
+    background-color: transparent;
+}
+
+h2 {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Oxygen,;
+     margin: 0;
+     padding: 19px;
+     font-size: 30px;
+}
+
+.firstsection-container {
+        padding-left: 10px;
+}
+
+.first-text, .secondtext {
+    background-color: rgb(217, 237, 247);
+    display: inline-block;
+    width: 43%;
+    vertical-align: top;  
+}
+
+@media screen and (max-width: 430px) {
+    .first-text, .secondtext {
+        display: block;
+        width: auto;
+    } 
+}
+    
+.thirdtext, .forthtext{
+        display: inline-block;
+        width: 43%;
+        vertical-align: top;
+}
+
+@media screen and (max-width: 430px) {
+    .thirdtext, .forthtext {
+        display: block;
+        width: auto;
+    }
+
+    .title-bar {
+        position: fixed;
+        z-index: 100;
+        width: auto;
+    }
+    .menu-bar {
+        display: none;
+    }
+    body {
+        padding: 1%;
+    }
+}
+
+.first-text, .secondtext, .thirdtext, .forthtext {
+    margin: 7px;
+    padding: 10px 10px 10px 10px;
+}
+
+select {
+    padding: 8px;
+    border: none;
+    width: 100%;
+}
+
+.thirdtext {
+    background-color: white;
+}
+
+.forthtext {
+    background-color: rgb(242, 222, 222);
+    color: rgb(169, 68, 66);
+}
+
+.second-section-container {
+    display: grid;
+    grid-template-columns: 350px 350px 350px;
+    height: 755px;
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-top: 10px;
+    padding-left: 10px;
+    color: white;
+    position: relative;
+}
+
+.a, .e {
+    background-color: rgb(72, 77, 83);
+    padding-top: 0px;
+}
+
+.b, .c, .g, .i {
+    background-color: rgb(4, 175, 118);
+}
+
+.d, .f, .h, .l {
+    background-color: rgb(80, 133, 217);
+}
+
+.j, .k {
+    background-color: rgb(228, 95, 95);
+}
+
+.m {
+    background-color: rgba(128, 0, 128, 0.733);
+} 
+.a, .b, .c, .d, .e, .f, .g, .h,.i, .j, .k, .l, .m {
+    position: relative;
+}
+
+.second-section-container p {
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+
+}
+
+@media screen and (max-width: 430px) {
+        .second-section-container {
+        display: grid;
+        grid-template-columns: 320px;
+        height: 250vh;
+        row-gap: 10px;
+        margin-top: 10px;
+        margin-left: 10px;
+        padding-left: 10px;
+        color: white;
+        position: relative;
+    }
+    
+} 
