@@ -41,7 +41,7 @@ input {
     top: 46px;
     bottom: 0;
     left: 0;
-    height: 100vh;
+    height: 150vh;
     width: 210px;
     padding: 60px 20px 60px 0px;
 }
@@ -63,7 +63,7 @@ input {
 
 .subhead-container {
     height: 40px;
-    width: 100%;
+    width: auto;
     align-items: center;
     justify-content: start;
     background-color: white;
@@ -71,7 +71,7 @@ input {
 }
 
 .mainsection-container {
-    background-color: rgba(237, 229, 229, 0.367);    
+    background-color: white;
 }
    
 .home-sub-headerlink {
@@ -92,7 +92,7 @@ h2 {
 }
 
 .firstsection-container {
-        padding-left: 10px;
+        padding-left: 7px;
 }
 
 .first-text, .secondtext {
@@ -210,4 +210,5 @@ select {
         position: relative;
     }
     
+
 } 
